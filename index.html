@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Hoje, sexta-feira, 25/12/2026, Natal: sem pregão na B3 e sem fechamento novo. Último fechamento verificado, quarta-feira, 23/12/2026: dólar comercial R$ 5,648, Ibovespa +0,63% aos 166.987 pontos e Selic/juros de 13,75% ao ano, explicados sem economês, com o efeito no bolso de quem ganha menos, conversor, notícias com fonte e data e guia completo de impostos (alíquota, ICMS em cada estado, PIS, Cofins, CBS, ISS e IBS). Aplicativo grátis para Android (v1.10).">
+<link rel="icon" href="data:,">
+<title>Economia ao Vivo — hoje, sexta-feira, 25/12/2026 (Natal, sem pregão na B3): dólar, Ibovespa e Selic sem economês</title>
+<!-- ECONOMIA_AO_VIVO_APP_VERSION=1.10 code 11 https://muse.ai/files/1543316708863347/998309126450000/2rfdmoq6vqqy2y2rcv6eyhl3/EconomiaAoVivo-v1.10.apk -->
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0b0e14;--card:#161c28;--card2:#1d2536;--txt:#f2f5fa;--mut:#a7b2c4;--yel:#ffc93c;--grn:#3ddc84;--red:#ff7a7a;--line:#26304a}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+main{max-width:880px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:2rem;margin:8px 0 2px;letter-spacing:-.02em}
+.sub{color:var(--yel);font-weight:700;margin:0 0 10px}
+.lead{color:var(--mut);margin:0 0 18px;font-size:1.05rem}
+h2{font-size:1.35rem;margin:34px 0 10px}
+h3{margin:0 0 6px;font-size:1.08rem}
+p{margin:0 0 10px}
+a{color:var(--yel)}
+.btn{display:inline-block;background:var(--yel);color:#141414;font-weight:800;text-decoration:none;padding:14px 22px;border-radius:14px;font-size:1.05rem;min-height:48px}
+.btn2{display:inline-block;background:var(--card2);color:var(--txt);font-weight:700;text-decoration:none;padding:14px 20px;border-radius:14px;min-height:48px;border:1px solid var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.aviso{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--mut);margin:16px 0}
+.aviso b{color:var(--txt)}
+.seguranca{background:var(--card);border:1px solid var(--yel);border-radius:16px;padding:18px;margin:0 0 16px}
+.seguranca h2{margin:0 0 8px;font-size:1.2rem}
+.seguranca p{color:var(--mut)}
+.seguranca p b,.seguranca li b{color:var(--txt)}
+.seguranca ul{margin:0 0 10px;padding-left:20px;color:var(--mut)}
+.seguranca li{margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.card .nome{font-weight:800;font-size:1.02rem}
+.card .cod{color:var(--mut);font-size:.8rem}
+.card .val{font-size:1.55rem;font-weight:800;margin:8px 0 2px;font-variant-numeric:tabular-nums}
+.card .pct{font-weight:700;font-size:.92rem}
+.up{color:var(--grn)}.down{color:var(--red)}
+.card .desc{color:var(--mut);font-size:.9rem;margin-top:8px}
+.card .quando{color:var(--mut);font-size:.78rem;margin-top:8px}
+.status{color:var(--mut);font-size:.9rem;margin:10px 0}
+button{background:var(--card2);color:var(--txt);border:1px solid var(--line);border-radius:12px;padding:12px 18px;font-weight:700;font-size:1rem;min-height:48px;cursor:pointer}
+label{display:block;font-weight:700;margin:12px 0 6px}
+input,select{width:100%;background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:1.1rem;min-height:52px}
+.conv{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.conv{grid-template-columns:1fr}}
+.result{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:14px}
+.result .big{font-size:1.4rem;font-weight:800}
+.mut{color:var(--mut)}
+.noticia{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:12px}
+.data{color:var(--yel);font-weight:700;font-size:.9rem;margin-bottom:4px}
+.fonte{font-size:.92rem;color:var(--mut)}
+.manchete{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.manchete a{color:var(--txt);font-weight:700;text-decoration:none}
+.manchete a:hover{text-decoration:underline}
+.manchete .meta{color:var(--yel);font-size:.85rem;font-weight:700;margin-top:4px}
+.grupo{border-top:1px solid var(--line);padding:12px 0 4px}
+.grupo:first-of-type{border-top:0}
+.grupo .taxa{font-size:1.5rem;font-weight:800;color:var(--yel);font-variant-numeric:tabular-nums}
+.grupo .ufs{color:var(--txt);font-weight:600}
+.exemplo{background:var(--card2);border-radius:14px;padding:16px;margin:14px 0}
+.exemplo .big{font-size:1.35rem;font-weight:800}
+.timeline{margin:0;padding-left:20px}
+.timeline li{margin-bottom:10px}
+footer{color:var(--mut);font-size:.9rem;margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
+.hoje{background:var(--card2);border:2px solid var(--yel);border-radius:16px;padding:18px;margin:14px 0 18px}
+.hoje .dia{font-size:1.45rem;font-weight:800;line-height:1.25;margin:0 0 8px}
+.hoje p{color:var(--mut)}
+.hoje p b{color:var(--txt)}
+</style>
+</head>
+<body>
+<main>
+<h1>Economia ao Vivo</h1>
+<p class="sub">Ibovespa · dólar · real · euro · Bitcoin — sem economês</p>
+<div class="hoje">
+<p class="dia">Hoje é sexta-feira, 25/12/2026 — Natal</p>
+<p><b>Hoje não há pregão na B3 e não há fechamento novo.</b> Não existe fechamento de hoje para mostrar: o último fechamento é o de <b>quarta-feira, 23/12/2026</b> — <b>dólar comercial R$ 5,648</b>, <b>Ibovespa +0,63%, aos 166.987 pontos</b>, e <b>Selic/juros de 13,75% ao ano</b>. A B3 volta em <b>28/12/2026</b>. As fichas abaixo continuam com a fonte e a data de cada uma, sem fingir notícia de outro dia como se fosse de hoje.</p>
+<p><b>O que isso significa no bolso de quem ganha menos:</b> juros altos, em 13,75% ao ano, encarecem o <b>crediário, a fatura do cartão e qualquer dívida</b> de quem precisa dividir o básico. E o dólar nesse nível, perto de R$ 5,65, pesa no preço da <b>comida, do combustível e do remédio</b>, porque parte do que o Brasil consome vem de fora ou acompanha o preço de fora.</p>
+</div>
+<p class="lead">Quanto vale o seu dinheiro, o que aconteceu no último fechamento verificado (quarta-feira, 23/12/2026, último pregão antes do Natal) e como isso chega no bolso de quem ganha pouco. Em português simples, com fonte e data.</p>
+
+
+<h2>Fechamento do pregão — quarta-feira, 23/12/2026</h2>
+<div class="noticia">
+<p class="data">Quarta-feira, 23/12/2026 · último pregão antes do Natal · fato, com fonte e data junto de cada número</p>
+<p>O último pregão fechou assim (quarta-feira, 23/12/2026): dólar comercial na venda R$ 5,648, queda de 0,13% (UOL Economia, 23/12/2026); dólar à vista R$ 5,6476, -0,10% (ADVFN, 23/12/2026); Ibovespa em alta de 0,63%, aos 166.987,43 pontos, virando para alta à tarde depois do anúncio da equipe da Fazenda (UOL Economia, 23/12/2026); euro PTAX do Banco Central R$ 6,0358, -0,44%, e dólar PTAX R$ 5,6568, -0,12% (Banco Central via TradeMap, 23/12/2026); Bitcoin cerca de R$ 265.774 às 17h27 de 23/12/2026, -1,88% em 24 horas; Selic/juros básicos em 13,75% ao ano, mantidos pelo Copom em 09/12/2026 (Banco Central), com próxima decisão em 27/01/2027.</p>
+<p class="mut">PTAX é a taxa de referência calculada pelo Banco Central. Por isso o dólar comercial e o dólar PTAX aparecem com valores um pouco diferentes: são medições diferentes, não erro escondido. O Bitcoin negocia 24 horas, então o preço dele muda a toda hora: o valor acima é a referência das 17h27 de 23/12/2026, não um fechamento da B3. A B3 fica fechada em 24 e 25/12 e volta em 28/12/2026.</p>
+<p class="fonte">Fontes do fechamento: <a href="https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/23/dolar-e-bolsa-fechamento-23-de-dezembro-de-2026.ghtm">UOL Economia, 23/12/2026 — dólar e Ibovespa</a>; <a href="https://br.advfn.com/jornal/2026/12/dolar-fecha-em-queda-no-brasil-apesar-de-avanco-no-exterior-com-ipca-15-e-equipe-economica-no-radar/">ADVFN, 23/12/2026 — dólar à vista</a>; <a href="https://trademap.com.br/noticias/news-8745112">TradeMap, 23/12/2026 — PTAX do Banco Central (dólar e euro)</a>; <a href="https://thebrazilnews.com.br/cotacoes/criptomoedas/bitcoin-btc/">The Brazil News — Bitcoin, referência das 17h27 de 23/12/2026</a>.</p>
+<h3>O que isso pode significar — efeitos prováveis, separados do fato</h3>
+<p><b>Para os mais pobres:</b> o que pesa já é a comida mais cara — o IPCA-15 de dezembro subiu 0,67%, com alimentação e bebidas +1,34% no mês (IBGE, 23/12/2026). Dólar um pouco menor ajuda pouco e devagar em produto importado e combustível, sem promessa de queda de preço na prateleira. E a Selic alta, em 13,75% ao ano, continua encarecendo empréstimo, parcela e cartão de quem precisa dividir o básico.</p>
+<p><b>Para empresários e empreendedores:</b> crédito caro e inflação de custo apertam a margem. O anúncio da equipe da Fazenda foi lido pelo mercado como sinal de cuidado com as contas públicas; se esse sinal virar ação concreta, pode aliviar os juros futuros — mas isso é expectativa, não garantia.</p>
+<p><b>Para investidores:</b> com a Selic em 13,75% ao ano, a renda fixa segue rendendo alto. A bolsa reagiu bem ao anúncio da equipe econômica e fechou em alta, num pregão de pouca liquidez, típico de fim de ano — movimento de um dia não é promessa de ganho nem de perda.</p>
+<p><b>Para o Brasil:</b> a inflação de 2026 fechou em 5,08% pelo IPCA-15, acima do teto da meta de 4,5% (IBGE, 23/12/2026). Isso pressiona o Banco Central a manter os juros altos por mais tempo, o que segura o crédito e o crescimento.</p>
+<p><b>Resumo honesto:</b> dólar e euro caíram um pouco, a bolsa subiu, o Bitcoin caiu no dia e o juro básico segue alto. Para o bolso de quem ganha menos, o fato do dia que mais pesa não é a bolsa: é a comida mais cara e o crédito caro.</p>
+</div>
+
+<section class="seguranca" aria-labelledby="seguranca-titulo">
+<h2 id="seguranca-titulo">Antes de baixar: por que o Android pode avisar “aplicativo prejudicial”?</h2>
+<p>Se o celular mostrar esse aviso, <b>não quer dizer que o Economia ao Vivo seja vírus</b>. O aviso aparece porque o aplicativo <b>ainda não está na Play Store</b>: o Android desconfia de qualquer aplicativo instalado por fora da loja oficial e chama de “desconhecido” ou “prejudicial” mesmo sem ter achado vírus nenhum.</p>
+<ul>
+<li><b>Não pede senha, CPF, cartão nem código</b> de confirmação. Se alguma cópia pedir isso, não é a nossa: feche e não instale.</li>
+<li><b>Não coleta dados pessoais</b> e não tem cadastro. Ele usa só o necessário: <b>internet</b> para buscar as cotações e notícias, <b>notificação</b>, só se você permitir (conferir notícia não garante aviso a cada notícia) e permissão para <b>instalar a atualização</b> quando sair versão nova.</li>
+<li><b>Baixe só deste site oficial.</b> Arquivo recebido por WhatsApp, grupo ou site desconhecido pode ser cópia adulterada, mesmo com o mesmo nome.</li>
+</ul>
+<p><b>Se o aviso aparecer:</b> toque em <b>Mais detalhes</b> e depois em <b>Instalar assim mesmo</b>. Se o Android perguntar, permita instalar desta fonte só para este aplicativo.</p>
+<p>A segurança do site e do aplicativo é <b>conferida pelo gerente Muse</b> antes de cada publicação: link, versão e permissões são verificados. Sendo honesto: isso não é um antivírus e nenhum site ou aplicativo é impossível de hackear. Por isso a regra de ouro continua valendo — baixe só daqui e desconfie de cópia pedindo dinheiro, senha ou prometendo lucro fácil.</p>
+</section>
+
+<div class="row">
+<a class="btn" id="baixar-app" href="https://muse.ai/files/1543316708863347/998309126450000/2rfdmoq6vqqy2y2rcv6eyhl3/EconomiaAoVivo-v1.10.apk">⬇ Baixar o aplicativo grátis (v1.10)</a>
+<a class="btn2" href="#painel">Ver o painel</a>
+<a class="btn2" href="#impostos">Impostos: ICMS, PIS, Cofins, CBS e IBS</a>
+</div>
+<p class="mut" style="margin-top:8px">Android · versão 1.10 · grátis, sem cadastro. Quem já tem o aplicativo instala por cima, sem desinstalar e sem excluir nada. <b>Este link de download é válido até 27/12/2026 às 09h57 (horário de Brasília)</b> — depois disso, volte a esta página para pegar o link novo.</p>
+
+<div class="aviso"><b>Hoje, sexta-feira, 25/12/2026, Natal, não há pregão na B3 nem fechamento novo. Último fechamento verificado: quarta-feira, 23/12/2026, último pregão antes do Natal (B3 fechada em 24 e 25/12, volta em 28/12).</b> O resumo desse dia está logo no começo desta página, com fonte e data junto de cada número. O painel abaixo parte dos valores desse fechamento e busca cotações novas a cada 60 segundos; <b>esta página também confere notícias ao abrir, no botão “Conferir notícias agora” e de 5 em 5 minutos enquanto estiver aberta</b> — sempre mostrando a fonte, o dia e a hora da última conferência e a data de cada notícia. Conferir não garante notícia nova: se nada novo e verificado tiver saído, a última notícia fica na tela <b>com a data dela</b>, sem fingir que é do dia em que você abriu a página. Número mexendo durante o pregão não é preço novo no mercado nem na bomba no mesmo dia.</div>
+
+<h2 id="painel">Painel</h2>
+<p class="status" id="status">Hoje, 25/12/2026, Natal, sem pregão na B3: mostrando os valores do último fechamento verificado, de quarta-feira, 23/12/2026. Buscando cotações de referência…</p>
+<div class="grid">
+<div class="card">
+<div class="nome">Ibovespa</div><div class="cod">IBOV · B3</div>
+<div class="val" id="v-ibov">166.987</div>
+<div class="pct up" id="p-ibov">▲ +0,63% em 23/12/2026</div>
+<p class="desc">O termômetro das maiores empresas do Brasil. Subiu na quarta, 23/12/2026, virando para alta à tarde depois do anúncio da equipe da Fazenda, num pregão de pouca liquidez antes do Natal.</p>
+<p class="quando">fechamento de quarta, 23/12/2026 (166.987,43 pontos) · UOL Economia</p>
+</div>
+<div class="card">
+<div class="nome">Dólar</div><div class="cod">USD/BRL</div>
+<div class="val" id="v-usd">R$ 5,648</div>
+<div class="pct down" id="p-usd">▼ −0,13% em 23/12/2026</div>
+<p class="desc">Quanto custa 1 dólar em reais (dólar comercial). Dólar alto = gasolina, comida, remédio, peça e carro mais caros. Na quarta, 23/12/2026, caiu um pouco, com o mercado reagindo bem ao anúncio da equipe da Fazenda.</p>
+<p class="quando" id="q-usd">fechamento de quarta, 23/12/2026 · dólar à vista R$ 5,6476 · PTAX: R$ 5,6568</p>
+</div>
+<div class="card">
+<div class="nome">Real</div><div class="cod">R$ 1 em dólar</div>
+<div class="val" id="v-brl">US$ 0,1771</div>
+<div class="pct up" id="p-brl">▲ +0,13% em 23/12/2026</div>
+<p class="desc">Quanto o nosso dinheiro vale lá fora: R$ 100 compram cerca de US$ 17,71.</p>
+<p class="quando" id="q-brl">calculado do dólar comercial · quarta, 23/12/2026</p>
+</div>
+<div class="card">
+<div class="nome">Euro</div><div class="cod">EUR/BRL</div>
+<div class="val" id="v-eur">R$ 6,0358</div>
+<div class="pct down" id="p-eur">▼ −0,44% em 23/12/2026</div>
+<p class="desc">Quanto custa 1 euro em reais. Euro alto = remédio, máquina, peça e produto da Europa mais caros.</p>
+<p class="quando" id="q-eur">euro PTAX do Banco Central · quarta, 23/12/2026</p>
+</div>
+<div class="card">
+<div class="nome">Bitcoin</div><div class="cod">BTC/BRL · negocia 24h</div>
+<div class="val" id="v-btc">R$ 265.774</div>
+<div class="pct down" id="p-btc">▼ −1,88% em 24h (23/12/2026)</div>
+<p class="desc">Moeda digital que negocia também no fim de semana. Sobe e cai muito mais que o dólar — cuidado com promessa de lucro fácil.</p>
+<p class="quando" id="q-btc">quarta, 23/12/2026, às 17h27 · The Brazil News · negocia 24h, o preço muda a toda hora</p>
+</div>
+</div>
+<p style="margin-top:12px"><button type="button" id="atualizar">Atualizar agora</button></p>
+
+<h2>Conversor: quanto vale o seu dinheiro?</h2>
+<p class="mut">Digite um valor e veja na hora. Exemplo: “tenho R$ 12.000 — quantos dólares eu recebo? E quantos euros?” Também funciona ao contrário.</p>
+<div class="conv">
+<div><label for="valor">Quanto você tem?</label><input id="valor" type="number" inputmode="decimal" min="0" step="any" value="12000"></div>
+<div><label for="moeda">Em qual moeda?</label>
+<select id="moeda"><option value="BRL">Real (R$)</option><option value="USD">Dólar (US$)</option><option value="EUR">Euro (€)</option></select></div>
+</div>
+<div class="result" id="resultado"></div>
+<p class="mut" style="margin-top:10px">Atenção na hora de trocar de verdade: esse é o valor pela cotação do painel. No banco ou na casa de câmbio você pode receber menos, porque eles cobram taxa e usam preço de compra e de venda diferentes, e em alguns casos entra IOF. Pergunte sempre: “quanto eu recebo na mão, já com todas as taxas?”</p>
+<p class="mut" id="ref">Referência do fechamento de 23/12/2026: 1 dólar = R$ 5,648 · 1 euro = R$ 6,0358 · 1 real = US$ 0,1771.</p>
+
+<h2>Entenda sem economês</h2>
+<p><b>Dólar e euro altos</b> encarecem o que vem de fora e o que acompanha o preço de fora: comida, combustível, remédio, peça de moto e carro. Com o dólar em R$ 5,648 no último fechamento (23/12/2026), esse peso continua no mercado, no posto e na farmácia. <b>Selic alta</b> (mantida em 13,75% ao ano pelo Copom em 09/12/2026) encarece crediário, fatura do cartão, empréstimo e qualquer dívida — pesa mais em quem precisa dividir o básico. <b>Bolsa caindo</b> por muito tempo faz empresa segurar investimento e contratação, e isso pode virar menos emprego.</p>
+<p>A ligação é direta: uma fala do governo, uma lei, um imposto novo ou uma decisão do Banco Central pode mexer no dólar e na bolsa — e isso chega no posto, no mercado e no empréstimo de quem ganha menos. Aqui, quando o dólar cai, a gente diz também. Sem esconder o outro lado.</p>
+
+<h2 id="impostos">Impostos sem economês: alíquota, ICMS, PIS, Cofins, CBS e IBS</h2>
+<p class="mut">Guia fechado, conferido em terça-feira, 22/12/2026. Aqui está tudo junto: o que é alíquota e quanto ela está, o que é o ICMS e quanto ele cobra em cada estado, o que são PIS e Cofins e quanto valem (eles <b>não mudam por estado</b>: são federais), como esses impostos prejudicam quem ganha menos e o que são a <b>CBS</b> e o <b>IBS</b>, os dois impostos novos da Reforma Tributária. Se você ouviu falar em “CBI”, o nome certo é <b>CBS</b>; e o outro que costuma ser esquecido é o <b>IBS</b>. Fato, número e interpretação vão separados, com fonte.</p>
+
+<div class="noticia">
+<p class="data">1 · O que é alíquota?</p>
+<h3>Alíquota é a porcentagem do imposto</h3>
+<p><b>Alíquota</b> é o percentual que o governo cobra sobre um valor. Esse valor sobre o qual a porcentagem incide se chama <b>base de cálculo</b>. A conta é simples:</p>
+<div class="exemplo">
+<p><b>Imposto = base de cálculo × alíquota</b></p>
+<p>Exemplo: numa compra de <b>R$ 200</b> com alíquota de <b>18%</b>, o imposto é 200 × 18% = <b>R$ 36</b>.</p>
+</div>
+<p>Quando você ouve “a alíquota subiu de 18% para 20%”, quer dizer que, na mesma compra de R$ 200, o imposto passa de R$ 36 para R$ 40. <b>Alíquota maior = preço final maior</b>, se a loja repassar — e, no imposto sobre consumo, ela repassa, porque o imposto já nasce embutido no preço da prateleira.</p>
+<p>Detalhe que quase ninguém conta: no ICMS, a alíquota é calculada <b>“por dentro”</b>, ou seja, sobre o preço que já inclui o próprio imposto. Por isso, num produto de R$ 100 em Minas Gerais (18%), são <b>R$ 18 de ICMS dentro dos R$ 100</b> e R$ 82 do resto (produto, lucro, outros custos e outros impostos). Você não paga R$ 100 + R$ 18; os R$ 18 já estão escondidos nos R$ 100.</p>
+<div class="exemplo">
+<p><b>Exemplo concreto, do jeito que acontece no mercado:</b></p>
+<p>João foi ao supermercado e comprou um <b>pacote de batata congelada para fritar</b> por <b>R$ 20,00</b>. Vamos usar, neste exemplo, a alíquota geral de Minas Gerais: <b>18% de ICMS</b>.</p>
+<p>A conta é: <b>R$ 20,00 × 18% = R$ 3,60</b>.</p>
+<p class="big">Dos R$ 20,00 que o João pagou, R$ 3,60 são ICMS escondido dentro do preço.</p>
+<p>Os outros <b>R$ 16,40</b> são a batata, o transporte, o custo do mercado, o lucro e os outros impostos. O João não pagou R$ 20,00 + R$ 3,60 no caixa: ele pagou R$ 20,00 no total, e <b>R$ 3,60 desse total foram para o estado</b> como ICMS. É assim que o imposto sobre consumo funciona: você paga sem ver a cobrança separada.</p>
+<p><b>E se o João morasse em outro estado?</b> No mesmo pacote de R$ 20,00, com a alíquota geral de 17% (Espírito Santo, Mato Grosso, Mato Grosso do Sul, Rio Grande do Sul e Santa Catarina), o ICMS dentro do preço seria <b>R$ 3,40</b>. Com a de 23% (Maranhão, a maior do país), seria <b>R$ 4,60</b> — R$ 1,00 a mais de imposto no mesmo pacote, só por mudar o estado.</p>
+<p class="mut"><b>Aviso honesto:</b> este exemplo é <b>ilustrativo</b>, com a conta conferida (20 × 18% = 3,60), para você enxergar como a alíquota vira dinheiro. A alíquota real da batata congelada pode ser diferente, porque ela <b>varia por estado e por produto</b>: item da cesta básica pode pagar menos ou ter isenção, e produto industrializado pode ter regra própria. Para saber o imposto exato de um produto, vale a lei do estado onde ele é vendido — a tabela de alíquotas gerais por estado está logo abaixo, conferida em 22/12/2026.</p>
+</div>
+</div>
+
+<div class="noticia">
+<p class="data">2 · O que é o ICMS?</p>
+<h3>ICMS: o imposto estadual escondido no preço</h3>
+<p><b>ICMS</b> é a sigla de <b>Imposto sobre Circulação de Mercadorias e Serviços</b>. É um imposto dos <b>estados e do Distrito Federal</b> — cada estado define a sua alíquota em lei própria. Ele incide sobre:</p>
+<ul class="timeline">
+<li><b>Mercadorias</b> em geral: comida, roupa, eletrodoméstico, peça de moto e de carro, material de construção;</li>
+<li><b>Combustível, energia elétrica e telefone/internet</b> (comunicação);</li>
+<li><b>Transporte entre cidades e entre estados</b> (intermunicipal e interestadual);</li>
+<li><b>Produtos importados</b> que entram no país.</li>
+</ul>
+<p>Quem recolhe o ICMS para o estado é a empresa, mas <b>quem paga de verdade é você</b>, porque o valor vai embutido no preço. É por isso que ele é chamado de <b>imposto indireto</b> ou <b>imposto sobre o consumo</b>: você paga sem ver, toda vez que compra. Serviço comum da cidade (corte de cabelo, oficina, academia) não paga ICMS: paga <b>ISS</b>, imposto do município.</p>
+<p>O ICMS é a <b>maior fonte de dinheiro dos estados</b>. É com ele que o estado paga parte de saúde, educação, polícia e estrada. Dos 100% arrecadados, 75% ficam com o estado e 25% vão para os municípios, pela regra da Constituição. Ou seja: o imposto pesa no seu bolso, mas também financia o serviço público que você usa — o problema não é existir imposto, é <b>quanto</b> se cobra, <b>de quem</b> se cobra e <b>como</b> o dinheiro é gasto.</p>
+<p><b>Não é uma alíquota só.</b> A tabela abaixo traz a <b>alíquota geral</b> (também chamada de modal): a que vale para a mercadoria comum, sem regra própria. Produtos específicos têm alíquota diferente em cada estado: itens da cesta básica e remédios costumam pagar menos ou ter isenção; energia, combustível, bebida alcoólica, cigarro e cosmético costumam pagar mais. Alguns estados ainda somam um <b>adicional para fundo de combate à pobreza</b> (FCP/FECP) em parte das operações — no Rio de Janeiro, por exemplo, a carga geral é 20% de ICMS + 2% de FECP = <b>22%</b> na maior parte das operações.</p>
+</div>
+
+<div class="noticia">
+<p class="data">3 · Quanto o ICMS está em cada estado (2026)</p>
+<h3>Alíquota geral do ICMS, estado por estado</h3>
+<p>Em 2026, a alíquota geral vai de <b>17%</b>, nos estados que menos cobram, a <b>23%</b>, no Maranhão, a maior do país. A única mudança geral de 2026 foi em Alagoas, que subiu de 19% para 20,5% em 01/04/2026 (Lei estadual 9.776/2025). Nos demais estados, a alíquota geral ficou igual à de 2025.</p>
+<div class="grupo"><span class="taxa">17%</span> <span class="ufs">Espírito Santo (ES) · Mato Grosso (MT) · Mato Grosso do Sul (MS) · Rio Grande do Sul (RS) · Santa Catarina (SC)</span></div>
+<div class="grupo"><span class="taxa">18%</span> <span class="ufs">Amapá (AP) · Minas Gerais (MG) · São Paulo (SP)</span></div>
+<div class="grupo"><span class="taxa">19%</span> <span class="ufs">Acre (AC) · Goiás (GO) · Pará (PA) · Sergipe (SE)</span></div>
+<div class="grupo"><span class="taxa">19,5%</span> <span class="ufs">Paraná (PR) · Rondônia (RO)</span></div>
+<div class="grupo"><span class="taxa">20%</span> <span class="ufs">Amazonas (AM) · Ceará (CE) · Distrito Federal (DF) · Paraíba (PB) · Rio Grande do Norte (RN) · Roraima (RR) · Tocantins (TO)</span></div>
+<div class="grupo"><span class="taxa">20,5%</span> <span class="ufs">Alagoas (AL) · Bahia (BA) · Pernambuco (PE)</span></div>
+<div class="grupo"><span class="taxa">22%</span> <span class="ufs">Rio de Janeiro (RJ) — 20% de ICMS + 2% de fundo de combate à pobreza na maior parte das operações</span></div>
+<div class="grupo"><span class="taxa">22,5%</span> <span class="ufs">Piauí (PI)</span></div>
+<div class="grupo"><span class="taxa">23%</span> <span class="ufs">Maranhão (MA) — a maior alíquota geral do país</span></div>
+<p style="margin-top:12px"><b>E quando a mercadoria vem de outro estado?</b> Aí vale a alíquota <b>interestadual</b>, igual para o país inteiro e definida pelo Senado: <b>12%</b> como regra geral; <b>7%</b> nas vendas do Sul e do Sudeste (exceto Espírito Santo) para Norte, Nordeste, Centro-Oeste e Espírito Santo; e <b>4%</b> para produto importado ou com mais de 40% de conteúdo importado. Quando você compra de outro estado pela internet, o estado onde você mora fica com a diferença entre a alíquota dele e a interestadual — é o chamado DIFAL. Na prática, para o consumidor, o que manda no preço final continua sendo a alíquota do estado onde ele mora.</p>
+<p class="fonte">Fonte da tabela: <a href="https://www.jettax.com.br/blog/aliquota-de-icms-por-estado-em-2026-tabela-interna-e-interestadual/">levantamento das alíquotas internas gerais de ICMS por estado em 2026 (Jettax, atualizado em 27/10/2026)</a>, a partir das leis estaduais. Produto com alíquota própria pode pagar diferente: confira a regra do seu estado para o item específico.</p>
+
+<div class="exemplo">
+<p><b>Comparação pedida: Bahia × Minas Gerais — e o caso especial da gasolina</b></p>
+<p>Na mercadoria comum, a diferença aparece direto. Numa compra de <b>R$ 200</b> com a alíquota geral de cada estado em 2026:</p>
+<p><b>Bahia (BA), 20,5%:</b> R$ 200 × 20,5% = <b>R$ 41,00 de ICMS</b> dentro do preço.<br>
+<b>Minas Gerais (MG), 18%:</b> R$ 200 × 18% = <b>R$ 36,00 de ICMS</b> dentro do preço.</p>
+<p class="big">Na mesma compra de R$ 200, são R$ 5,00 a mais de ICMS na Bahia do que em Minas.</p>
+<p><b>Mas a gasolina é exceção: não use a alíquota geral nela.</b> Desde a Lei Complementar 192/2022, o ICMS da gasolina deixou de ser porcentagem e virou <b>valor fixo por litro</b> (o chamado <i>ad rem</i>), cobrado uma vez só no começo da cadeia (monofásico) e <b>igual no país inteiro</b>. Em 2026, esse valor é <b>R$ 1,57 por litro</b> — o mesmo na Bahia, em Minas Gerais e em todos os outros estados. Para comparar: o diesel está em R$ 1,17 por litro e o gás de cozinha (GLP) em R$ 1,47 por quilo, também iguais em todo o país em 2026. A partir de <b>01/02/2027</b>, o ICMS da gasolina sobe para <b>R$ 1,64 por litro</b>, reajuste aprovado pelos estados no Confaz — de novo, igual para todo mundo.</p>
+<p>Então, se o litro está mais caro num posto da Bahia do que num de Minas (ou o contrário), <b>não é o ICMS geral de 20,5% contra 18% que explica</b>, porque na gasolina os dois estados cobram os mesmos R$ 1,57 por litro. A diferença na bomba vem do resto da conta:</p>
+<ul class="timeline">
+<li><b>Preço da gasolina na refinaria ou na importação</b>, que acompanha petróleo e dólar;</li>
+<li><b>Etanol anidro misturado</b> na gasolina comum, com preço próprio;</li>
+<li><b>Outros tributos</b>, como os federais (Cide, PIS e Cofins), que podem mudar por decisão do governo federal;</li>
+<li><b>Frete e distância</b> até a base de distribuição e até o posto — posto longe da refinaria paga mais para receber o combustível;</li>
+<li><b>Margem da distribuidora</b> que vende para o posto;</li>
+<li><b>Custo e margem do posto</b> (aluguel, funcionário, energia) e a <b>concorrência</b> na rua: onde há vários postos disputando, o preço tende a cair; onde há um só, tende a subir.</li>
+</ul>
+<p>Resumo em português simples: <b>na mercadoria comum, Bahia cobra mais ICMS que Minas (20,5% contra 18%). Na gasolina, o ICMS é o mesmo nos dois (R$ 1,57 por litro em 2026)</b> — quem manda na diferença de preço na bomba é frete, distribuidora, posto, concorrência e os outros tributos.</p>
+<p class="fonte">Fontes, conferidas em 22/12/2026: <a href="https://www.economia.df.gov.br/w/aliquotas-do-icms-sobre-combustiveis-sao-atualizadas">Secretaria de Economia do Distrito Federal — alíquotas <i>ad rem</i> de 2026: gasolina R$ 1,57/litro, diesel R$ 1,17/litro e GLP R$ 1,47/quilo, desde 01/01/2026 (Convênios ICMS 112/2025 e 113/2025 do Confaz, pela Lei Complementar 192/2022)</a>; <a href="https://www.sefaz.pb.gov.br/announcements/17110-sefaz-pb-esclarece-aprovacao-do-confaz-sobre-atualizacao-dos-combustiveis">Sefaz-PB, 10/12/2025 — valor único e fixo válido para os 26 estados e o Distrito Federal</a>; composição do preço na bomba (refinaria, etanol anidro, tributos, distribuição e revenda): <a href="https://precos.petrobras.com.br/w/preco-gasolina-br">Petrobras, com dados da ANP e do Cepea/USP</a>.</p>
+</div>
+
+<h3>Veja no seu bolso: quanto de ICMS vai dentro da compra?</h3>
+<p class="mut">Escolha o estado e o valor da compra. A conta usa a alíquota geral do estado, “por dentro”, do jeito que o ICMS é cobrado. É uma estimativa para entender o peso: produto com alíquota reduzida paga menos; energia e supérfluo podem pagar mais. <b>Não use esta calculadora para gasolina, diesel e gás de cozinha</b>: neles o ICMS é valor fixo por litro ou quilo, igual no país inteiro (em 2026, R$ 1,57/litro na gasolina), como explicado na comparação Bahia × Minas Gerais acima.</p>
+<div class="conv">
+<div><label for="icms-valor">Valor da compra (R$)</label><input id="icms-valor" type="number" inputmode="decimal" min="0" step="any" value="200"></div>
+<div><label for="icms-estado">Seu estado</label>
+<select id="icms-estado">
+<option value="19">Acre (AC) — 19%</option>
+<option value="20.5">Alagoas (AL) — 20,5%</option>
+<option value="18">Amapá (AP) — 18%</option>
+<option value="20">Amazonas (AM) — 20%</option>
+<option value="20.5">Bahia (BA) — 20,5%</option>
+<option value="20">Ceará (CE) — 20%</option>
+<option value="20">Distrito Federal (DF) — 20%</option>
+<option value="17">Espírito Santo (ES) — 17%</option>
+<option value="19">Goiás (GO) — 19%</option>
+<option value="23">Maranhão (MA) — 23%</option>
+<option value="17">Mato Grosso (MT) — 17%</option>
+<option value="17">Mato Grosso do Sul (MS) — 17%</option>
+<option value="18" selected>Minas Gerais (MG) — 18%</option>
+<option value="19">Pará (PA) — 19%</option>
+<option value="20">Paraíba (PB) — 20%</option>
+<option value="19.5">Paraná (PR) — 19,5%</option>
+<option value="20.5">Pernambuco (PE) — 20,5%</option>
+<option value="22.5">Piauí (PI) — 22,5%</option>
+<option value="22">Rio de Janeiro (RJ) — 22% com o fundo</option>
+<option value="20">Rio Grande do Norte (RN) — 20%</option>
+<option value="17">Rio Grande do Sul (RS) — 17%</option>
+<option value="19.5">Rondônia (RO) — 19,5%</option>
+<option value="20">Roraima (RR) — 20%</option>
+<option value="17">Santa Catarina (SC) — 17%</option>
+<option value="18">São Paulo (SP) — 18%</option>
+<option value="19">Sergipe (SE) — 19%</option>
+<option value="20">Tocantins (TO) — 20%</option>
+</select></div>
+</div>
+<div class="result" id="icms-resultado"></div>
+</div>
+
+<div class="noticia">
+<p class="data">4 · Como o ICMS prejudica quem ganha menos</p>
+<h3>O mesmo imposto pesa muito mais no salário pequeno</h3>
+<p>O ICMS cobra a <b>mesma alíquota de todo mundo</b> na mesma compra. O rico e o pobre pagam os mesmos R$ 36 de ICMS numa compra de R$ 200 em Minas. A injustiça está no tamanho do salário de cada um:</p>
+<div class="exemplo">
+<p>Compra de <b>R$ 200</b> em Minas Gerais (18%) = <b>R$ 36 de ICMS</b> embutidos.</p>
+<p>Para quem ganha o salário mínimo vigente em 2026, <b>R$ 1.621</b>, esses R$ 36 são <b>2,22% do salário inteiro</b>.</p>
+<p>Para quem ganha <b>R$ 16.210</b> (dez salários mínimos), os mesmos R$ 36 são só <b>0,22%</b> da renda.</p>
+<p class="big">Mesma compra, mesmo imposto: o peso no bolso de quem ganha menos é 10 vezes maior.</p>
+</div>
+<p>Isso tem nome: imposto <b>regressivo</b> — quanto menor a renda, maior a fatia dela que vai para o imposto. Acontece por três motivos:</p>
+<ul class="timeline">
+<li><b>Quem ganha pouco gasta quase tudo em consumo.</b> Comida, luz, gás, transporte e remédio levam quase o salário inteiro — e tudo isso tem imposto embutido. Quem ganha muito consegue guardar e investir parte da renda, e essa parte não paga ICMS.</li>
+<li><b>O essencial é tributado.</b> Energia elétrica, combustível, telefone e alimento carregam ICMS, em vários estados com alíquota acima da geral. Não dá para “não comprar” luz e comida para fugir do imposto.</li>
+<li><b>O imposto não pergunta quanto você ganha.</b> Diferente do Imposto de Renda, que cobra porcentagem maior de quem ganha mais, o ICMS nem sabe quem está comprando. Na prateleira, todo mundo é igual — no fim do mês, não.</li>
+</ul>
+<p>Não é achismo: estudo com dados da Pesquisa de Orçamento Familiar do IBGE (2017–2018) calculou que as famílias dos <b>10% mais pobres comprometem em média 20,01% da renda só com ICMS</b>, enquanto os <b>10% mais ricos comprometem 4,96%</b> — cerca de quatro vezes menos, em proporção. Somando ICMS e IPVA, são 21,59% da renda dos mais pobres contra 6,02% dos mais ricos.</p>
+<p class="fonte">Fonte: <a href="https://www.scielo.br/j/rsocp/a/FzxqtNVqVrHtgnvK9TjNSLz/?format=pdf">“Imposto alto para quem? Uma análise da desigualdade na tributação estadual” (Revista de Sociologia e Política, 2024)</a>, com microdados da POF/IBGE 2017–2018. São médias por faixa de renda: cada família sente um peso diferente conforme o que consome e o estado onde mora.</p>
+<p><b>O outro lado, sem esconder:</b> o ICMS financia saúde, educação e segurança nos estados e municípios. Cortar alíquota sem dizer de onde sai o dinheiro pode virar menos serviço para o mesmo povo que paga o imposto. A discussão honesta é: cobrar menos do consumo essencial, cobrar mais de renda e patrimônio de quem tem muito, e gastar bem o que arrecada. Quem promete “acabar com o imposto” sem mostrar a conta está escondendo metade da história.</p>
+</div>
+
+
+<div class="noticia">
+<p class="data">5 · O que são PIS e Cofins? (não é “Confins”)</p>
+<h3>PIS e Cofins: contribuições federais escondidas no preço</h3>
+<p><b>PIS</b> é a sigla de <b>Programa de Integração Social</b> (junto com o Pasep, voltado ao servidor público). O dinheiro do PIS financia principalmente o <b>seguro-desemprego e o abono salarial</b> do trabalhador. <b>Cofins</b> — com “o”, não “Confins” — é a <b>Contribuição para o Financiamento da Seguridade Social</b>: financia <b>saúde pública (SUS), Previdência (INSS) e assistência social</b>.</p>
+<p>Os dois são <b>contribuições sociais federais</b>, cobradas pela União (Receita Federal) sobre o <b>faturamento (receita bruta) das empresas</b>. Quem recolhe é a empresa, mas, como no ICMS, o custo entra na conta do preço: no fim, <b>quem paga é quem compra</b>. É mais um imposto sobre o consumo, só que federal.</p>
+<h3>Quanto valem o PIS e a Cofins em cada estado?</h3>
+<p class="big" style="font-size:1.2rem;font-weight:800">Não existe PIS e Cofins de cada estado: a regra é a mesma no Brasil inteiro.</p>
+<p>Diferente do ICMS — que é estadual e vai de 17% a 23% conforme o estado, como na tabela acima —, <b>PIS e Cofins não mudam na Bahia, em Minas Gerais, em São Paulo nem em nenhum dos 26 estados e do Distrito Federal</b>. O que muda a alíquota não é o estado onde você mora: é o <b>regime da empresa</b> que vende e o <b>tipo de produto</b>. São dois regimes principais:</p>
+<div class="grupo"><span class="taxa">3,65%</span> <span class="ufs"><b>Regime cumulativo</b> (regra geral das empresas no Lucro Presumido): PIS de <b>0,65%</b> + Cofins de <b>3%</b>, sobre o faturamento, <b>sem direito a descontar crédito</b> do que a empresa pagou nas compras dela.</span></div>
+<div class="grupo"><span class="taxa">9,25%</span> <span class="ufs"><b>Regime não cumulativo</b> (regra geral das empresas no Lucro Real): PIS de <b>1,65%</b> + Cofins de <b>7,6%</b>, mas a empresa <b>desconta créditos</b> sobre compras e insumos previstos em lei. Por isso, 9,25% é a alíquota de partida, não necessariamente o que ela paga no fim do mês.</span></div>
+<p style="margin-top:12px"><b>E a empresa pequena?</b> No <b>Simples Nacional</b>, PIS e Cofins já vêm dentro da guia única (DAS), junto com os outros impostos — não se paga 3,65% nem 9,25% separados. O <b>MEI</b> paga valor fixo mensal. E há <b>produtos com regra própria</b>: parte da cesta básica tem alíquota zero de PIS/Cofins, e itens como combustível e remédio podem ter cobrança concentrada numa etapa só da cadeia (regime monofásico). Por isso não existe um número único que sirva para todo produto da prateleira.</p>
+<div class="exemplo">
+<p><b>Exemplo com o João e a batata congelada de R$ 20,00:</b></p>
+<p>Vamos supor, só para enxergar a conta, que o supermercado esteja no <b>regime cumulativo (3,65%)</b>. Sobre a venda de R$ 20,00:</p>
+<p>PIS: R$ 20,00 × 0,65% = <b>R$ 0,13</b><br>
+Cofins: R$ 20,00 × 3% = <b>R$ 0,60</b><br>
+<b>PIS + Cofins = R$ 0,73</b> dentro daquela venda.</p>
+<p>Se o mercado estivesse no <b>não cumulativo</b>, a conta de partida seria R$ 20,00 × 9,25% = <b>R$ 1,85</b> — mas ele descontaria os créditos das compras que fez, então o valor final recolhido seria menor que R$ 1,85. <b>Não some 18% de ICMS + 9,25% de PIS/Cofins achando que é isso que sai do seu bolso na batata</b>: as bases de cálculo são diferentes (o STF decidiu que o ICMS destacado na nota não entra na base do PIS/Cofins), há créditos no caminho e produto com alíquota própria pode pagar menos ou zero.</p>
+<p><b>E se o João comprasse a mesma batata na Bahia?</b> O ICMS geral seria maior (20,5% contra 18% em Minas, como na comparação acima), mas o <b>PIS e a Cofins seriam os mesmos</b>, porque são federais: o que manda é o regime do mercado e o produto, não o estado.</p>
+<p class="mut"><b>Aviso honesto:</b> exemplo ilustrativo, com a conta conferida (20 × 3,65% = 0,73), para mostrar o tamanho da cobrança. O PIS/Cofins real embutido num produto específico depende do regime de cada empresa da cadeia e da regra daquele item.</p>
+</div>
+<h3>Como PIS e Cofins prejudicam quem ganha menos</h3>
+<p>Do mesmo jeito que o ICMS: são <b>impostos regressivos</b>. A alíquota é igual para todo mundo na mesma compra, mas pesa muito mais em quem ganha pouco, porque quem ganha pouco gasta quase todo o salário em consumo — comida, luz, gás, transporte, remédio — e tudo isso carrega imposto embutido. Quem ganha muito guarda e investe parte da renda, e essa parte não paga PIS, Cofins nem ICMS.</p>
+<ul class="timeline">
+<li><b>Você paga sem ver.</b> Não vem escrito no cupom quanto da batata, do arroz ou da conta de luz é PIS/Cofins. Imposto escondido é imposto que ninguém cobra do político.</li>
+<li><b>No regime cumulativo, há efeito cascata:</b> como a empresa não desconta crédito, o imposto pode incidir de novo em cada etapa (indústria, distribuidora, mercado), e esse acúmulo entra no preço final.</li>
+<li><b>O essencial não escapa.</b> Não dá para deixar de comer, acender a luz ou pegar ônibus para fugir da cobrança. É por isso que imposto sobre consumo morde primeiro o mais pobre.</li>
+</ul>
+<h3>Se a alíquota do PIS/Cofins subir, quem paga no fim?</h3>
+<p>Resumindo tudo: <b>não é só o empresariado, o investidor e o empreendedor que são afetados — principalmente os mais pobres são afetados, porque eles são os consumidores finais.</b> Entenda a cadeia, passo a passo:</p>
+<ul class="timeline">
+<li><b>1. A cobrança nasce na empresa.</b> É o mercado, a indústria ou o prestador que recolhe o PIS e a Cofins para a Receita Federal. No papel, quem paga é a empresa.</li>
+<li><b>2. A empresa tenta repassar.</b> Imposto maior é custo maior. Para não perder margem, a empresa tenta embutir esse custo no preço de venda — do mesmo jeito que embute aluguel, energia e salário de funcionário. Empresário, empreendedor e investidor também sentem: margem menor, menos dinheiro para investir e contratar. Mas eles têm saídas que o consumidor não tem: repassar ao preço, negociar com fornecedor, cortar outro custo, descontar crédito (no regime não cumulativo) e espalhar o risco em vários negócios.</li>
+<li><b>3. Quem compra paga a conta.</b> No fim da cadeia está o <b>consumidor final</b>: a pessoa que compra a comida, a roupa, o remédio e o material de construção. Ela <b>não tem para quem repassar</b>, não desconta crédito nenhum e não recebe nota separando o imposto. O PIS/Cofins maior chega para ela disfarçado de preço maior na prateleira.</li>
+<li><b>4. O mais pobre paga a maior fatia.</b> Quem ganha pouco gasta quase tudo o que ganha em consumo essencial — e é justamente sobre esse consumo que PIS, Cofins e ICMS incidem. Quem ganha muito guarda e investe parte da renda, e essa parte não paga imposto sobre consumo. Por isso, a mesma alíquota maior tira uma fatia bem maior do salário de quem ganha menos.</li>
+</ul>
+<div class="exemplo">
+<p><b>Exemplo com números, para enxergar o repasse:</b></p>
+<p>Imagine — é só um exemplo, não é lei nova — que o PIS/Cofins do regime cumulativo subisse <b>1 ponto percentual</b>, de 3,65% para 4,65%. No pacote de batata congelada de <b>R$ 20,00</b> do João, a cobrança passaria de <b>R$ 0,73 para R$ 0,93</b>: são <b>R$ 0,20 a mais</b> naquele pacote, que o mercado tentaria embutir no preço.</p>
+<p>Parece pouco num pacote só. Mas some a compra do mês: numa cesta de <b>R$ 800</b> em produtos sujeitos a essa cobrança, 1 ponto a mais seriam <b>R$ 8,00 a mais por mês</b> — <b>R$ 96,00 no ano</b> — saindo do bolso de quem já gasta quase tudo com o básico, se o repasse for integral.</p>
+<p class="mut"><b>Aviso honesto:</b> o repasse nem sempre é total nem imediato. Se há muita concorrência na rua, a empresa pode segurar parte do aumento na própria margem por um tempo; se o produto é essencial e pouca gente vende, o repasse tende a ser maior e mais rápido. E nem todo item da cesta paga a mesma alíquota — parte da cesta básica tem alíquota zero, como explicado acima. O que não muda é a direção da conta: <b>alíquota maior sobre o consumo, cedo ou tarde, vira preço maior para o consumidor final — e pesa mais em quem ganha menos.</b></p>
+</div>
+<p><b>O outro lado, sem esconder:</b> PIS e Cofins financiam seguro-desemprego, abono salarial, SUS, aposentadorias e assistência social — justamente serviços que quem ganha menos mais usa. O problema não é a existência da cobrança: é ela cair sobre o consumo de todo mundo, inclusive de quem mal fecha o mês, num sistema cheio de exceção e de regra diferente para cada produto. A discussão honesta é a mesma do ICMS: cobrar menos do essencial, cobrar mais de renda e patrimônio de quem tem muito e gastar bem o que arrecada.</p>
+<p><b>Prós e contras do PIS/Cofins de hoje — prós:</b> financiam seguridade social, seguro-desemprego e abono salarial; a regra é nacional, sem guerra fiscal entre estados. <b>Contras:</b> escondidos no preço, regressivos (pesam mais no salário pequeno), com dois regimes, crédito complicado e uma lista enorme de exceções por produto — confusão que encarece o custo da empresa e acaba no preço.</p>
+<p class="fonte">Fontes das alíquotas: Lei 9.718/1998 (cumulativo: PIS 0,65% e Cofins 3%), Lei 10.637/2002 (PIS não cumulativo: 1,65%) e Lei 10.833/2003 (Cofins não cumulativa: 7,6%); resumo conferido em 22/12/2026 em <a href="https://fisco.com.br/artigos/pis-cofins/">guia de alíquotas e regimes de PIS/Cofins em 2026</a> e na <a href="https://www.es.gov.br/pis-pasep-cofins">página oficial sobre PIS/Pasep e Cofins (Governo do Espírito Santo, com a legislação federal)</a>.</p>
+</div>
+
+<div class="noticia">
+<p class="data">6 · O que são a CBS e o IBS? (o “CBI” e o outro que você esqueceu)</p>
+<h3>CBS e IBS: os dois impostos novos da Reforma Tributária</h3>
+<p>Se você ouviu “CBI”, o nome certo é <b>CBS</b>. E o outro, que é fácil esquecer, é o <b>IBS</b>. Guarde assim, em português simples:</p>
+<ul class="timeline">
+<li><b>CBS — Contribuição sobre Bens e Serviços:</b> é a parte <b>federal</b>. Vai tomar o lugar do <b>PIS e da Cofins</b> (e o IPI é zerado para quase tudo).</li>
+<li><b>IBS — Imposto sobre Bens e Serviços:</b> é a parte dos <b>estados, do Distrito Federal e dos municípios</b>. Vai tomar o lugar do <b>ICMS</b> (estadual) e do <b>ISS</b> (municipal).</li>
+</ul>
+<p>Ou seja: <b>PIS + Cofins viram CBS; ICMS + ISS viram IBS.</b> Cinco impostos sobre consumo (PIS, Cofins, IPI, ICMS e ISS) viram dois, com a mesma lógica de cobrança. Abaixo, primeiro o IBS; a alíquota da CBS entra logo depois, na parte dos números.</p>
+<p><b>IBS</b> é a sigla de <b>Imposto sobre Bens e Serviços</b>. Ele foi criado pela <b>Reforma Tributária do consumo</b> (Emenda Constitucional 132/2023, regulamentada pela Lei Complementar 214/2025) e é de <b>estados, Distrito Federal e municípios juntos</b>. Ele vai substituir dois impostos de uma vez:</p>
+<ul class="timeline">
+<li><b>ICMS</b> (estadual) — o imposto da mercadoria, que você viu acima;</li>
+<li><b>ISS</b> (municipal) — o imposto do serviço da cidade.</li>
+</ul>
+<p>IBS + CBS formam o chamado <b>IVA dual</b>: dois impostos com a mesma lógica, um para estados e municípios, outro para a União. O IPI é zerado para quase tudo — sobrevive só para proteger a Zona Franca de Manaus.</p>
+<p><b>O que muda na prática:</b></p>
+<ul class="timeline">
+<li><b>Regra única no país inteiro.</b> Hoje são 27 leis de ICMS e milhares de leis de ISS, cada uma com exceção própria. Com o IBS, a regra é a mesma; o que pode variar é a alíquota de cada estado e município, dentro do desenho da lei.</li>
+<li><b>Imposto fica onde você consome.</b> Hoje, boa parte do ICMS fica no estado onde a fábrica ou o centro de distribuição está. Com o IBS, a arrecadação vai para o estado e a cidade de quem compra. Estado pobre, que consome mas produz pouco, tende a receber mais do que recebe hoje; estado produtor tende a perder — por isso a transição é longa e tem mecanismo de compensação.</li>
+<li><b>Crédito em toda a cadeia.</b> Cada empresa desconta o imposto que pagou na compra anterior, para o imposto não ir acumulando “em cascata” até o preço final. No fim, quem paga é o consumidor, uma vez só, sobre o valor final.</li>
+<li><b>Preço mais transparente.</b> O imposto tende a aparecer destacado com mais clareza na nota, em vez de escondido em cinco cobranças diferentes.</li>
+</ul>
+<h3>Quanto vão ser as alíquotas da CBS e do IBS?</h3>
+<p><b>A CBS já tem número para o começo:</b> em <b>2026</b>, ano de teste, ela é de <b>0,9%</b>, destacada na nota só para testar o sistema, compensável com o PIS e a Cofins — você não paga CBS <b>além</b> de PIS/Cofins em 2026. Quando a cobrança de verdade começar (regra geral: 2027; com o adiamento do STF explicado abaixo, a partir de <b>01/03/2027</b>), a alíquota-padrão da CBS será de <b>10,4%</b> (alíquota de referência de 10,5% fixada pelo Senado, menos 0,1 ponto), e <b>PIS e Cofins são extintos</b>. Atenção: <b>não compare 10,4% direto com os 3,65% ou 9,25% de hoje</b> achando que o imposto triplicou — a base de cálculo muda, o crédito passa a valer em toda a cadeia e a CBS é cobrada “por fora” do preço, não escondida dentro dele. O que importa é o preço final na prateleira, e isso só se confirma quando a cobrança começar.</p>
+<p><b>Resposta honesta: a alíquota cheia ainda não está fechada.</b> Ela será fixada ano a ano por resolução do Senado, calculada para manter a arrecadação — a chamada <b>alíquota de referência</b>. O que existe hoje são estimativas e os números da transição:</p>
+<ul class="timeline">
+<li><b>2026 — ano de teste:</b> IBS de <b>0,1%</b> e CBS de <b>0,9%</b> aparecem na nota fiscal só para testar o sistema, com recolhimento dispensado para quem cumprir as obrigações. O ICMS continua valendo normalmente, nas alíquotas da tabela acima.</li>
+<li><b>2027 e 2028:</b> o IBS continua simbólico, <b>0,1%</b> (0,05% estadual + 0,05% municipal), e a CBS entra de verdade: alíquota-padrão de <b>10,4%</b> em 2027 (referência de 10,5% fixada pelo Senado, menos 0,1 ponto), no lugar de PIS e Cofins, que são extintos. ICMS e ISS seguem integrais nesses dois anos.</li>
+<li><b>2029 a 2032:</b> ICMS e ISS vão caindo — <b>90%, 80%, 70% e 60%</b> das alíquotas atuais — enquanto o IBS cresce no lugar deles.</li>
+<li><b>2033:</b> ICMS e ISS são <b>extintos</b>. Fica só IBS + CBS.</li>
+</ul>
+<p>Você vai ouvir falar em <b>“26,5%”</b>. Cuidado: esse número <b>não é alíquota fechada</b>. Ele foi uma estimativa antiga do Ministério da Fazenda para a soma IBS + CBS no sistema pronto (cerca de 17,7% de IBS + 8,8% de CBS) e entrou na lei como <b>gatilho</b>: se a soma passar de 26,5%, o governo é obrigado a propor medidas para reduzir. Estimativas mais recentes já apontaram soma maior, perto de 27,9%, o que mostra que o número final depende de conta que ainda será feita e votada. <b>Quem afirmar hoje a alíquota exata do IBS em 2033 está chutando.</b></p>
+<p><b>Atenção ao adiamento noticiado nesta página:</b> em 21/12/2026, decisão do ministro Dias Toffoli (STF) adiou o início da cobrança nova de 01/01/2027 para <b>01/03/2027</b>, ainda dependendo de referendo do Plenário. Se confirmado, janeiro e fevereiro de 2027 seguem com os impostos atuais (PIS, Cofins, IPI, ICMS e ISS). O calendário acima é a regra geral da reforma; a data de virada da CBS pode escorregar esses dois meses.</p>
+<h3>E para quem ganha menos: o que a reforma promete?</h3>
+<ul class="timeline">
+<li><b>Cesta Básica Nacional com alíquota zero</b> de IBS e CBS: arroz, feijão, leite, café, açúcar, farinha, macarrão, pão francês, carnes, peixes, queijos, sal, entre outros itens listados na lei, além de hortaliças, frutas e ovos. Alíquota zero não garante queda de preço na prateleira — depende de a cadeia repassar —, mas tira o imposto federal, estadual e municipal desses alimentos.</li>
+<li><b>Redução de 60%</b> da alíquota para uma lista de setores, como saúde, educação e outros previstos na lei.</li>
+<li><b>Cashback: devolução de imposto para família de baixa renda.</b> Quem está no CadÚnico com renda de até meio salário mínimo por pessoa recebe de volta parte do imposto: <b>100% da CBS e 20% do IBS</b> no botijão de gás de até 13 kg e nas contas de luz, água, esgoto, gás canalizado e telecomunicações; <b>20% da CBS e 20% do IBS</b> nas demais compras. A inclusão é automática, mas é preciso <b>pedir a nota fiscal com o CPF</b> de alguém da família para a devolução ser calculada. O cashback da CBS vale sobre o consumo a partir de 2027; o do IBS, a partir de 2029, quando ele começa a substituir o ICMS.</li>
+</ul>
+<h3>Prós e contras, lado a lado</h3>
+<p><b>CBS que vem aí — prós:</b> uma regra federal só no lugar de PIS, Cofins e IPI, com crédito em toda a cadeia (acaba o efeito cascata do regime cumulativo) e imposto destacado com mais clareza. <b>Contras e riscos:</b> continua sendo cobrança sobre consumo; a alíquota-padrão de 10,4% assusta na comparação direta, e o alívio real depende de o crédito funcionar, de a cesta básica ficar mesmo com alíquota zero e de o preço cair na prateleira — promessa que só o tempo confirma.</p>
+<p><b>ICMS de hoje — prós:</b> é a maior fonte de dinheiro dos estados e financia saúde, educação, polícia e estrada; 25% vai para os municípios. <b>Contras:</b> 27 leis diferentes, imposto escondido no preço, mesma alíquota para rico e pobre e peso maior justamente no essencial — é o imposto regressivo explicado acima, de 17% a 23% conforme o estado.</p>
+<p><b>IBS que vem aí — prós:</b> regra única no país, imposto ficando na cidade e no estado de quem consome, crédito em toda a cadeia para não acumular imposto sobre imposto, cesta básica com alíquota zero e cashback para família de baixa renda do CadÚnico. <b>Contras e riscos:</b> continua sendo imposto sobre consumo; a alíquota cheia ainda não está fechada (as estimativas da soma IBS + CBS já passaram dos 26,5% que disparam a revisão na lei); a transição até 2033 é longa e confusa para empresa pequena; e, se o cashback não chegar direito ou o preço não cair na prateleira, quem ganha menos continua pagando a maior fatia da renda.</p>
+<p><b>Resumo honesto do IBS:</b> ele simplifica um sistema confuso, acaba com a guerra fiscal entre estados e traz mecanismos (cesta básica zero e cashback) feitos para aliviar quem ganha menos. Mas ele continua sendo imposto sobre consumo: se a alíquota final ficar alta e o cashback não chegar direito, o peso regressivo continua. A reforma troca a <b>forma</b> de cobrar; <b>quanto</b> vai custar no seu bolso só se sabe quando a alíquota de referência for fixada e o preço da prateleira mostrar. Aqui, quando esse número sair, ele entra nesta página com fonte e data — sem chute.</p>
+<p class="fonte">Fontes: Emenda Constitucional 132/2023 e Lei Complementar 214/2025; <a href="https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria">cartilha da Receita Federal sobre a CBS (Ministério da Fazenda, dezembro de 2026)</a>, com a alíquota-padrão de 10,4% em 2027 e as regras do cashback; <a href="https://oquesobrou.com.br/blog/cronograma-reforma-tributaria">cronograma da transição 2026–2033 conferido nas fontes oficiais em 16/12/2026</a>.</p>
+</div>
+
+<h2>Últimas notícias de economia</h2>
+<p class="mut">Manchetes buscadas direto das fontes — <b>G1 Economia</b> e <b>Agência Brasil</b> — ao abrir esta página, ao tocar no botão e de 5 em 5 minutos enquanto ela estiver aberta. Cada manchete mostra a fonte, o dia e a hora em que saiu, e leva para a matéria completa. Aqui não se inventa notícia: se a conferência não achar nada novo, as manchetes abaixo continuam com a data delas.</p>
+<p class="status" id="news-status">Conferindo as notícias mais recentes…</p>
+<div id="news-list"><p class="mut">Buscando manchetes nas fontes…</p></div>
+<p style="margin-top:12px"><button type="button" id="news-btn">Conferir notícias agora</button></p>
+
+<h2>Notícias verificadas do dia — quarta-feira, 23/12/2026</h2>
+<p class="mut">Fichas curtas do dia, com quem fez, o que aconteceu, quando, quem noticiou, quem paga, quem ganha e o mecanismo provável. Fato e interpretação vão separados. Quando a fonte consultada não informa o nome do repórter, a gente diz isso em vez de inventar nome. Suspeita, investigação, projeção e expectativa não são apresentadas como fato consumado.</p>
+
+<div class="noticia">
+<p class="data">Quarta-feira, 23/12/2026 · Ministério da Fazenda</p>
+<h3>1 · Equipe da Fazenda de Luiz Carlos Trabuco é confirmada após reunião com Lula</h3>
+<p><b>Quem fez / o que aconteceu:</b> em <b>23/12/2026</b>, depois de reunião com o presidente Lula, foi confirmada a equipe do futuro ministro da Fazenda, <b>Luiz Carlos Trabuco</b>: <b>George Santoro</b> na Secretaria-Executiva, <b>Felipe Salto</b> no Tesouro Nacional, <b>Samuel Pessôa</b> e <b>Bráulio Borges</b> na Política Econômica e <b>Laura Carvalho</b> nas Reformas Econômicas.</p>
+<p><b>Quem ganha / quem paga:</b> ninguém ganha ou paga direto no anúncio. O efeito imediato foi no mercado: o dólar caiu e a bolsa virou para alta à tarde.</p>
+<p><b>Mecanismo provável:</b> o mercado leu os nomes como sinal de cuidado com as contas públicas. Isso é reação de expectativa, não garantia de resultado: o que vai importar é o que a equipe fizer, não só quem ela é.</p>
+<p class="fonte">Quem noticiou: <a href="https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/23/dolar-e-bolsa-fechamento-23-de-dezembro-de-2026.ghtm">UOL Economia, 23/12/2026</a> — repórter não informado na fonte consultada.</p>
+</div>
+
+<div class="noticia">
+<p class="data">Quarta-feira, 23/12/2026 · IBGE</p>
+<h3>2 · IPCA-15 de dezembro sobe 0,67% e 2026 fecha em 5,08%, acima do teto da meta</h3>
+<p><b>Quem fez / o que aconteceu:</b> o <b>IBGE</b> divulgou em <b>23/12/2026</b> que o IPCA-15 (prévia da inflação) subiu <b>0,67% em dezembro</b>, fechando 2026 em <b>5,08%</b> — acima do teto da meta de inflação, de 4,5%. <b>Alimentação e bebidas subiram 1,34% no mês</b>. O IPCA cheio de dezembro sai em <b>12/01/2027</b>.</p>
+<p><b>Quem paga:</b> principalmente quem gasta quase tudo o que ganha com comida, transporte e moradia. Inflação de alimentos pesa mais no bolso do mais pobre, porque comida ocupa a maior parte do salário de quem ganha pouco.</p>
+<p><b>Quem ganha:</b> ninguém ganha direto com inflação alta. Quem tem dinheiro aplicado em renda fixa pode ganhar mais se o Banco Central mantiver os juros altos por mais tempo — mas isso é efeito indireto.</p>
+<p><b>Mecanismo provável:</b> inflação acima do teto pressiona o Banco Central a segurar a Selic alta (hoje em 13,75% ao ano), o que mantém empréstimo, parcela e cartão caros.</p>
+<p class="fonte">Quem noticiou: <a href="https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro">Agência IBGE, 23/12/2026</a>.</p>
+</div>
+
+<div class="noticia">
+<p class="data">Quarta-feira, 23/12/2026 · Estados Unidos e petróleo</p>
+<h3>3 · Lá fora: inflação dos EUA desacelera, economia cresce forte e petróleo cai</h3>
+<p><b>O que aconteceu:</b> nos Estados Unidos, o <b>PCE</b> (índice de inflação acompanhado pelo banco central de lá) desacelerou para <b>+0,1% no mês e 3,8% em 12 meses</b>, e o <b>PIB do 3º trimestre cresceu 4,3% anualizado</b> (BEA, órgão oficial de estatísticas dos EUA). O <b>petróleo caiu</b> depois de o presidente Trump dizer que não há plano imediato de ataque ao Irã: o Brent de fevereiro recuou <b>3,46%, a US$ 90,65</b>.</p>
+<p><b>Quem ganha / quem pode pagar:</b> petróleo mais barato ajuda, com o tempo, combustível e frete — o que pode aliviar preço de comida e transporte. Por outro lado, economia americana forte pode manter os juros de lá altos, e juro alto nos EUA tende a segurar o dólar forte no mundo, inclusive contra o real.</p>
+<p><b>Mecanismo provável:</b> são forças contrárias: petróleo em queda puxa custo para baixo; juro americano alto puxa o dólar para cima. Nenhuma das duas muda o preço na prateleira amanhã — efeito, se vier, é devagar.</p>
+<p class="fonte">Quem noticiou: <a href="https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/23/dolar-e-bolsa-fechamento-23-de-dezembro-de-2026.ghtm">UOL Economia, 23/12/2026</a> e cobertura ao vivo do InfoMoney, 23/12/2026 — repórter não informado nas fontes consultadas.</p>
+</div>
+
+<div class="noticia">
+<p class="data">Quarta-feira, 23/12/2026 · Banco Central</p>
+<h3>4 · Fluxo cambial: saiu dólar em dezembro, mas 2026 acumula entrada</h3>
+<p><b>O que aconteceu:</b> segundo o <b>Banco Central</b>, houve <b>saída líquida de US$ 2,634 bilhões em dezembro até 18/12/2026</b>, mas no acumulado de 2026 há <b>entrada líquida de US$ 22,437 bilhões</b>.</p>
+<p><b>Em português simples:</b> “entrada de dólares” é quando entra mais dólar no Brasil do que sai — por exportação, investimento estrangeiro e empréstimo de fora. “Saída” é o contrário: sai mais do que entra, por importação, pagamento de dívida e investidor tirando dinheiro. Em dezembro saiu mais; no ano inteiro, entrou bem mais.</p>
+<p><b>Quem ganha / quem paga:</b> ninguém paga direto por esse número. Ele ajuda a explicar o dólar: quando entra muito dólar no ano, há mais oferta da moeda e a pressão de alta do dólar tende a ser menor; saída concentrada pode pressionar o dólar para cima por um tempo.</p>
+<p><b>Mecanismo provável:</b> saída em dezembro é comum no fim do ano, com remessas e pagamentos concentrados. O acumulado positivo do ano mostra que, no conjunto de 2026, entrou mais dólar do que saiu.</p>
+<p class="fonte">Quem noticiou: Banco Central, via Reuters, 23/12/2026 — repórter não informado na fonte consultada; link da matéria não informado na apuração desta página.</p>
+</div>
+
+<div class="noticia">
+<p class="data">Calendário · B3</p>
+<h3>5 · B3 fechada no Natal e no Ano-Novo: pregão volta em 28/12</h3>
+<p><b>O que acontece:</b> a <b>B3</b> não tem pregão em <b>24, 25 e 31/12/2026 e em 01/01/2027</b>. Os pregões são normais de <b>28 a 30/12/2026</b>. O pregão de quarta-feira, 23/12/2026, foi o último antes do Natal.</p>
+<p><b>Quem ganha / quem paga:</b> ninguém ganha ou paga por causa do calendário. Só atenção: sem pregão, dólar e bolsa não têm fechamento novo nesses dias — número que circular como “fechamento” em 24 ou 25/12 não é fechamento da B3. O Bitcoin, que negocia 24 horas, continua mexendo.</p>
+<p class="fonte">Fonte: B3, calendário de pregões de 2026/2027.</p>
+</div>
+
+<h2>Leve no bolso: aplicativo para Android</h2>
+<div class="noticia" data-app-version="1.10" data-app-code="11">
+<p>O aplicativo <b>Economia ao Vivo, versão 1.10</b>, tem o mesmo painel, conversor e notícias desta página, grátis e sem cadastro. Quem já tem o aplicativo instala a 1.10 por cima, sem desinstalar e sem excluir nada; quando sair versão nova, aparece o botão “Atualizar agora” dentro do próprio aplicativo. <b>O link de download desta página é válido até 27/12/2026 às 09h57 (horário de Brasília)</b> — depois disso, volte a esta página para pegar o link novo.</p>
+<p><b>Lembrete de segurança:</b> se o Android disser “aplicativo prejudicial” ou “desconhecido”, é porque ele ainda não está na Play Store — não é vírus. O aplicativo não pede senha, CPF, cartão nem código e não coleta dados pessoais. Toque em <b>Mais detalhes</b> e depois em <b>Instalar assim mesmo</b>, e baixe só deste site oficial.</p>
+<p><a class="btn2" href="#baixar-app">⬆ Ir para o botão de download da versão 1.10 (link válido até 27/12/2026 às 09h57, horário de Brasília)</a></p>
+<p class="mut">Se você vir uma cópia pedindo dinheiro, senha ou prometendo lucro, trate como golpe: baixe só por esta página.</p>
+</div>
+
+<footer>
+<p>Economia ao Vivo — edição de hoje, sexta-feira, 25/12/2026 (Natal, sem pregão na B3; último fechamento em 23/12/2026). Página pública, sem login e sem guardar dado de visitante. Cotações buscadas de fonte pública (AwesomeAPI) no seu navegador; se vier um número absurdo, ele é recusado e o último valor válido fica na tela. Notícias com fonte e data; repórter só é citado quando a fonte informa o nome.</p>
+</footer>
+</main>
+<script>
+var rates={USD:5.648,EUR:6.0358,BTC:265774};
+function fmt(n,d){return n.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});}
+function converter(){
+  var v=parseFloat(document.getElementById('valor').value)||0;
+  var m=document.getElementById('moeda').value;
+  var emReal = m==='BRL'? v : v*rates[m];
+  var usd=emReal/rates.USD, eur=emReal/rates.EUR;
+  var html='';
+  if(m!=='BRL') html+='<p>Em real você recebe cerca de</p><p class="big">R$ '+fmt(emReal,2)+'</p>';
+  if(m!=='USD') html+='<p>Em dólar você recebe cerca de</p><p class="big">US$ '+fmt(usd,2)+'</p>';
+  if(m!=='EUR') html+='<p>Em euro você recebe cerca de</p><p class="big">€ '+fmt(eur,2)+'</p>';
+  document.getElementById('resultado').innerHTML=html;
+  document.getElementById('ref').textContent='Referência: 1 dólar = R$ '+fmt(rates.USD,4)+' · 1 euro = R$ '+fmt(rates.EUR,4)+' · 1 real = US$ '+fmt(1/rates.USD,4)+'. O conversor acompanha a atualização do painel.';
+}
+function pct(el,val){
+  var e=document.getElementById(el); if(!e||isNaN(val))return;
+  e.textContent=(val>=0?'▲ +':'▼ −')+fmt(Math.abs(val),2)+'% na referência buscada';
+  e.className='pct '+(val>=0?'up':'down');
+}
+function quando(id,ts){
+  var e=document.getElementById(id); if(!e||!ts)return;
+  var d=new Date(ts*1000);
+  e.textContent='dado de '+d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})+', '+d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+}
+function buscar(){
+  fetch('https://economia.awesomeapi.com.br/last/USD-BRL,EUR-BRL,BTC-BRL')
+  .then(function(r){if(!r.ok)throw 0;return r.json();})
+  .then(function(j){
+    var u=parseFloat(j.USDBRL.bid), e=parseFloat(j.EURBRL.bid), b=parseFloat(j.BTCBRL.bid);
+    if(u>1&&u<20){rates.USD=u;document.getElementById('v-usd').textContent='R$ '+fmt(u,4);pct('p-usd',parseFloat(j.USDBRL.pctChange));quando('q-usd',parseInt(j.USDBRL.timestamp));
+      document.getElementById('v-brl').textContent='US$ '+fmt(1/u,4);pct('p-brl',-parseFloat(j.USDBRL.pctChange));quando('q-brl',parseInt(j.USDBRL.timestamp));}
+    if(e>1&&e<30){rates.EUR=e;document.getElementById('v-eur').textContent='R$ '+fmt(e,4);pct('p-eur',parseFloat(j.EURBRL.pctChange));quando('q-eur',parseInt(j.EURBRL.timestamp));}
+    if(b>10000&&b<5000000){rates.BTC=b;document.getElementById('v-btc').textContent='R$ '+fmt(b,0);pct('p-btc',parseFloat(j.BTCBRL.pctChange));quando('q-btc',parseInt(j.BTCBRL.timestamp));}
+    var agora=new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
+    document.getElementById('status').textContent='Hoje, sexta-feira, 25/12/2026, Natal, não há pregão na B3 nem fechamento novo. Última busca de cotações de referência: '+agora+' (horário do seu aparelho) — cada cartão mostra o dia e o horário do dado, e cotação buscada não é fechamento de hoje. O último fechamento verificado em texto é o de quarta-feira, 23/12/2026, com fonte e data logo no começo da página.';
+    converter();
+  })
+  .catch(function(){
+    document.getElementById('status').textContent='Hoje, 25/12/2026, Natal, sem pregão na B3, não deu para buscar cotação de referência agora. Continuam na tela os valores do último fechamento verificado, de quarta-feira, 23/12/2026, com o dia e o horário de cada dado.';
+  });
+}
+document.getElementById('valor').addEventListener('input',converter);
+document.getElementById('moeda').addEventListener('change',converter);
+document.getElementById('atualizar').addEventListener('click',buscar);
+function calcIcms(){
+  var v=parseFloat(document.getElementById('icms-valor').value)||0;
+  var sel=document.getElementById('icms-estado');
+  var taxa=parseFloat(sel.value)||0;
+  var nome=sel.options[sel.selectedIndex].text;
+  var imposto=v*taxa/100;
+  var resto=v-imposto;
+  var pctMinimo=imposto/1621*100;
+  document.getElementById('icms-resultado').innerHTML=
+    '<p>Numa compra de <b>R$ '+fmt(v,2)+'</b> — '+nome+' — vão embutidos cerca de</p>'+
+    '<p class="big">R$ '+fmt(imposto,2)+' de ICMS</p>'+
+    '<p class="mut">O resto, R$ '+fmt(resto,2)+', é produto, custo, lucro e outros impostos. Esses R$ '+fmt(imposto,2)+' equivalem a '+fmt(pctMinimo,2)+'% de um salário mínimo de R$ 1.621 (vigente em 2026). Para quem ganha dez salários mínimos, o mesmo imposto pesa dez vezes menos na renda: é assim que o imposto sobre consumo prejudica quem ganha menos.</p>';
+}
+document.getElementById('icms-valor').addEventListener('input',calcIcms);
+document.getElementById('icms-estado').addEventListener('change',calcIcms);
+calcIcms();
+converter(); buscar(); setInterval(buscar,60000);
+var FEEDS=[
+ {nome:'G1 Economia',url:'https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent('https://g1.globo.com/rss/g1/economia/')},
+ {nome:'Agência Brasil',url:'https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent('https://agenciabrasil.ebc.com.br/rss/economia/feed.xml')}
+];
+var newsSig='', newsUltimaBoa=null, newsConferindo=false;
+function esc(t){return String(t||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function parseData(str){
+  if(!str)return null;
+  var m=String(str).match(/(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})/);
+  if(m)return new Date(Date.UTC(+m[1],+m[2]-1,+m[3],+m[4],+m[5]));
+  var d=new Date(str); return isNaN(d)?null:d;
+}
+function rotuloData(d){
+  if(!d)return 'data não informada pela fonte';
+  var hoje=new Date(), ontem=new Date(Date.now()-864e5);
+  var dd=d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'});
+  var hh=d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+  if(d.toDateString()===hoje.toDateString())return 'hoje, '+dd+', às '+hh;
+  if(d.toDateString()===ontem.toDateString())return 'ontem, '+dd+', às '+hh;
+  return dd+'/'+d.getFullYear()+', às '+hh;
+}
+function agoraRotulo(){
+  var n=new Date();
+  return 'hoje, '+n.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})+', às '+n.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+}
+function conferirNoticias(){
+  if(newsConferindo)return; newsConferindo=true;
+  var status=document.getElementById('news-status');
+  var pedidos=FEEDS.map(function(f){
+    return fetch(f.url).then(function(r){if(!r.ok)throw 0;return r.json();})
+    .then(function(j){
+      if(!j||j.status!=='ok'||!j.items)throw 0;
+      return j.items.map(function(it){return {titulo:it.title,link:it.link,fonte:f.nome,data:parseData(it.pubDate)};});
+    }).catch(function(){return null;});
+  });
+  Promise.all(pedidos).then(function(listas){
+    newsConferindo=false;
+    var itens=[], ok=0;
+    listas.forEach(function(l){if(l){ok++;itens=itens.concat(l);}});
+    itens=itens.filter(function(i){return i.titulo&&i.link&&/^https:\/\//.test(i.link);});
+    var vistos={}, unicos=[];
+    itens.sort(function(a,b){return (b.data||0)-(a.data||0);});
+    itens.forEach(function(i){var k=i.titulo.toLowerCase().slice(0,80);if(!vistos[k]){vistos[k]=1;unicos.push(i);}});
+    unicos=unicos.slice(0,8);
+    if(!ok||!unicos.length){
+      status.textContent='Última conferência: '+agoraRotulo()+' — não deu para buscar nas fontes agora (pode ser a internet ou a fonte fora do ar). '+(newsUltimaBoa?'As manchetes abaixo são da conferência de '+newsUltimaBoa+', com a data de cada uma.':'Tente de novo no botão abaixo; nenhuma notícia foi inventada para preencher o espaço.');
+      if(!newsUltimaBoa)document.getElementById('news-list').innerHTML='<p class="mut">Sem manchetes no momento. As análises verificadas abaixo continuam valendo, com a data delas.</p>';
+      return;
+    }
+    var sig=unicos.map(function(i){return i.titulo;}).join('|');
+    var novidade=sig!==newsSig;
+    newsSig=sig; newsUltimaBoa=agoraRotulo();
+    document.getElementById('news-list').innerHTML=unicos.map(function(i){
+      return '<div class="manchete"><a href="'+esc(i.link)+'" target="_blank" rel="noopener">'+esc(i.titulo)+'</a><div class="meta">'+esc(i.fonte)+' · '+rotuloData(i.data)+'</div></div>';
+    }).join('');
+    status.textContent='Última conferência: '+newsUltimaBoa+'. '+(novidade?'Manchetes atualizadas direto das fontes; a mais recente saiu '+rotuloData(unicos[0].data)+'.':'Conferi e não há novidade verificada desde a última conferência — as manchetes abaixo seguem com a data delas.')+' Nova conferência automática em 5 minutos enquanto esta página estiver aberta.';
+  });
+}
+document.getElementById('news-btn').addEventListener('click',conferirNoticias);
+conferirNoticias();
+setInterval(conferirNoticias,300000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)conferirNoticias();});
+
+</script>
+</body>
+</html>
